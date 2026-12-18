@@ -29,11 +29,6 @@ TALKS = ROOT / "talks.yml"
 
 USER = "CandiedCode"
 EXCLUDED_OWNERS = {"candiedcode", "protopia-ai"}
-MAX_REPOS = 12
-PRS_PER_REPO = 3
-
-# Higher = more interesting to show. Keyed by conventional-commit type.
-TYPE_WEIGHT = {"feat": 5, "fix": 4, "perf": 4, "refactor": 3, "test": 2, "docs": 2}
 
 
 # --------------------------------------------------------------------------- #
@@ -97,18 +92,6 @@ def _gh(url: str, token: str | None) -> dict:
         return json.load(resp)
 
 
-def _clean_title(title: str) -> str:
-    title = re.sub(r":[a-z0-9_+-]+:\s*", "", title)  # gitmoji shortcodes
-    title = re.sub(r"[\U0001F300-\U0001FAFF\u2600-\u27BF]\s*", "", title)  # emoji
-    title = title.replace("|", "\\|").replace("[", "(").replace("]", ")")
-    return " ".join(title.split())
-
-
-def _score(title: str) -> int:
-    m = re.match(r"\s*(\w+)", title.lower())
-    return TYPE_WEIGHT.get(m.group(1), 1) if m else 1
-
-
 def fetch_merged_prs(token: str | None) -> list[dict]:
     excludes = " ".join(f"-user:{o}" for o in sorted(EXCLUDED_OWNERS))
     q = f"author:{USER} type:pr is:merged is:public {excludes}"
@@ -123,45 +106,47 @@ def fetch_merged_prs(token: str | None) -> list[dict]:
 
 
 def render_oss(token: str | None) -> str:
-    by_repo: dict[str, list[dict]] = defaultdict(list)
+    by_repo: dict[str, int] = defaultdict(int)
     for pr in fetch_merged_prs(token):
         repo = pr["repository_url"].removeprefix("https://api.github.com/repos/")
-        if repo.split("/")[0].lower() in EXCLUDED_OWNERS:
-            continue
-        by_repo[repo].append(pr)
+        if repo.split("/")[0].lower() not in EXCLUDED_OWNERS:
+            by_repo[repo] += 1
 
     repos = []
-    for name, prs in by_repo.items():
+    for name in by_repo:
         meta = _gh(f"https://api.github.com/repos/{name}", token)
-        repos.append((meta["stargazers_count"], meta["full_name"], meta["html_url"], prs))
+        repos.append((meta["stargazers_count"], meta["full_name"]))
     repos.sort(key=lambda r: (-r[0], r[1].lower()))
 
-    total_prs = sum(len(prs) for prs in by_repo.values())
-    lines = [
-        "## 🌱 Open Source Contributions",
-        "",
-        f"**{total_prs} merged pull requests** across **{len(repos)} upstream projects**"
-        " — the most-starred are shown below.",
-        "",
-    ]
-    for stars, full_name, url, prs in repos[:MAX_REPOS]:
-        top = sorted(prs, key=lambda p: (_score(p["title"]), p["closed_at"]), reverse=True)
-        picks = ", ".join(
-            f"[{_clean_title(p['title'])}]({p['html_url']})" for p in top[:PRS_PER_REPO]
+    badges = []
+    for _, full_name in repos:
+        owner, repo = full_name.split("/")
+        label = urllib.parse.quote(full_name, safe="/")
+        badge = (
+            f"https://img.shields.io/github/stars/{owner}/{repo}"
+            f"?style=flat-square&logo=github&label={label}&color=2ea44f"
         )
-        more = f" (+{len(prs) - PRS_PER_REPO} more)" if len(prs) > PRS_PER_REPO else ""
-        lines.append(f"- **[{full_name}]({url})** ⭐ {_fmt_stars(stars)} — {picks}{more}")
+        prs = (
+            f"https://github.com/{owner}/{repo}/pulls?q="
+            + urllib.parse.quote(f"is:pr author:{USER} is:merged")
+        )
+        badges.append(f'  <a href="{prs}"><img src="{badge}" alt="{full_name}" /></a>')
 
-    lines += [
-        "",
-        f"<sub>Auto-updated weekly · [all merged PRs](https://github.com/search?q="
-        f"{urllib.parse.quote(f'author:{USER} is:pr is:merged is:public')}&type=pullrequests)</sub>",
-    ]
-    return "\n".join(lines)
-
-
-def _fmt_stars(n: int) -> str:
-    return f"{n / 1000:.1f}k".replace(".0k", "k") if n >= 1000 else str(n)
+    search = urllib.parse.quote(f"author:{USER} is:pr is:merged is:public")
+    return "\n".join(
+        [
+            "## 🌱 Open Source Contributions",
+            "",
+            "Upstream projects I've contributed to (merged PRs), ordered by stars:",
+            "",
+            "<p>",
+            *badges,
+            "</p>",
+            "",
+            f"<sub>Auto-updated weekly · [all merged PRs](https://github.com/search?q={search}"
+            "&type=pullrequests)</sub>",
+        ]
+    )
 
 
 # --------------------------------------------------------------------------- #
