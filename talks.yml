@@ -1,0 +1,23 @@
+# Talks shown in the profile README (newest first, sorted automatically).
+# Editing this file triggers the "Update README" workflow.
+#
+# Fields:
+#   date:      YYYY-MM-DD (required)
+#   title:     talk title (required)
+#   event:     conference / meetup name (required)
+#   event_url: link to the event page (optional)
+#   location:  e.g. "Austin, TX" or "Virtual" (optional)
+#   slides:    URL, or a repo-relative path such as talks/2026-kubecon.pdf (optional)
+#   video:     recording URL (optional)
+#   code:      demo repo URL (optional)
+#
+# Example:
+# - date: 2026-11-12
+#   title: Shipping Privacy-Preserving LLM Inference
+#   event: KubeCon NA
+#   event_url: https://events.linuxfoundation.org/
+#   location: Atlanta, GA
+#   slides: talks/2026-11-kubecon.pdf
+#   video: https://youtu.be/...
+
+[]
