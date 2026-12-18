@@ -15,7 +15,7 @@
 
 ## 👩‍💻 About me
 
-- 🧭 **Lead** engineering teams that ship ML infrastructure from research to production
+- 🧭 **Lead** engineering teams that ship ML models and infrastructure from research to production
 - 🛡️ **Build** in the overlap of cloud native platforms, ML inference/training, and AI security
 - 🌍 **Contribute upstream** to the tools I depend on: PyTorch, Hugging Face, Kubernetes, Hypothesis, and more
 - 🤝 **Open to** speaking, open source collaboration, and mentoring engineers moving into leadership
