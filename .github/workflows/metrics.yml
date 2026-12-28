@@ -20,6 +20,15 @@ jobs:
   metrics:
     runs-on: ubuntu-latest
     steps:
+      - name: Validate metrics token
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ] || ! gh api user --silent; then
+            echo "::error::Metrics token check failed. Check GitHub API access and replace the GH_TOKEN Actions secret if invalid (classic PAT with read:user and repo scopes)."
+            exit 1
+          fi
+
       - uses: lowlighter/metrics@latest
         with:
           # Classic PAT with read:user + repo scopes (stored as GH_TOKEN secret)
