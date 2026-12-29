@@ -14,12 +14,12 @@
   <a href="https://orcid.org/0009-0008-1218-216X"><img src="https://img.shields.io/badge/ORCID-0009--0008--1218--216X-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
 </p>
 
-## 🧭 What I do
+## 👩‍💻 About me
 
-- **Lead** a remote, international engineering team that takes ML models and infrastructure from research to production
-- **Focus** on where cloud native platforms, ML inference and training, and AI security meet
-- **Contribute** upstream to the tools I depend on, including Hugging Face, Kubernetes and Hypothesis
-- **Open to** speaking, open source collaboration, and mentoring engineers moving into leadership
+- 🧭 **Lead** a remote, international engineering team that takes ML models and infrastructure from research to production
+- 🛡️ **Focus** on where cloud native platforms, ML inference and training, and AI security meet
+- 🌍 **Contribute upstream** to the tools I depend on, including Hugging Face, Kubernetes and Hypothesis
+- 🤝 **Open to** speaking, open source collaboration, and mentoring engineers moving into leadership
 
 ## 🔬 Featured work
 
@@ -27,8 +27,8 @@
 
 ## 📚 Learning in public
 
-- **Cryptography**, to go deeper on the foundations of security
-- **Hardware and robotics**, starting with a [Reachy Mini assistant](https://github.com/CandiedCode/reachy-assistant)
+- 🔐 **Cryptography**, to go deeper on the foundations of security
+- 🤖 **Hardware and robotics**, starting with a [Reachy Mini assistant](https://github.com/CandiedCode/reachy-assistant)
 
 <!--START_SECTION:talks-->
 <!-- No talks yet: add entries to talks.yml -->
@@ -64,3 +64,9 @@ Upstream projects I've contributed to (merged PRs), ordered by stars:
 
 <sub>Auto-updated weekly · [all merged PRs](https://github.com/search?q=author%3ACandiedCode%20is%3Apr%20is%3Amerged%20is%3Apublic&type=pullrequests)</sub>
 <!--END_SECTION:oss-->
+
+## 📊 Activity
+
+<p align="center">
+  <img src="./metrics.svg" alt="GitHub activity metrics" />
+</p>
