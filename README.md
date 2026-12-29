@@ -1,7 +1,8 @@
 <h1 align="center">Hi there, I'm Jennifer <img src="https://user-images.githubusercontent.com/64318469/176737130-33ef105d-385a-43e4-a68e-33ac3f19ab12.gif" height="32" alt="waving hand" /></h1>
 
 <p align="center">
-  <b>Engineering leader building secure, privacy-preserving ML platforms.</b><br>
+  <b>Engineering leader for AI agents, security and global teams.</b><br>
+  I treat technical excellence as a systems problem: architecture, incentives and people, designed together.<br>
   Currently leading engineering at <a href="https://github.com/protopia-ai">Protopia AI</a>.
 </p>
 
@@ -13,12 +14,21 @@
   <a href="https://orcid.org/0009-0008-1218-216X"><img src="https://img.shields.io/badge/ORCID-0009--0008--1218--216X-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
 </p>
 
-## 👩‍💻 About me
+## 🧭 What I do
 
-- 🧭 **Lead** engineering teams that ship ML models and infrastructure from research to production
-- 🛡️ **Build** in the overlap of cloud native platforms, ML inference/training, and AI security
-- 🌍 **Contribute upstream** to the tools I depend on: PyTorch, Hugging Face, Kubernetes, Hypothesis, and more
-- 🤝 **Open to** speaking, open source collaboration, and mentoring engineers moving into leadership
+- **Lead** a remote, international engineering team that takes ML models and infrastructure from research to production
+- **Focus** on where cloud native platforms, ML inference and training, and AI security meet
+- **Contribute** upstream to the tools I depend on, including Hugging Face, Kubernetes and Hypothesis
+- **Open to** speaking, open source collaboration, and mentoring engineers moving into leadership
+
+## 🔬 Featured work
+
+**[Does the sandbox hold?](https://github.com/CandiedCode/agent_sandboxes)** A study of how well an AI agent sandbox controls network access, tested against a real agent as well as scripted attacks. The core controls held. The weaknesses were in what an allowlist lets through, and the study documents 19 gaps with the test behind each one.
+
+## 📚 Learning in public
+
+- **Cryptography**, to go deeper on the foundations of security
+- **Hardware and robotics**, starting with a [Reachy Mini assistant](https://github.com/CandiedCode/reachy-assistant)
 
 <!--START_SECTION:talks-->
 <!-- No talks yet: add entries to talks.yml -->
@@ -54,9 +64,3 @@ Upstream projects I've contributed to (merged PRs), ordered by stars:
 
 <sub>Auto-updated weekly · [all merged PRs](https://github.com/search?q=author%3ACandiedCode%20is%3Apr%20is%3Amerged%20is%3Apublic&type=pullrequests)</sub>
 <!--END_SECTION:oss-->
-
-## 📊 Activity
-
-<p align="center">
-  <img src="./metrics.svg" alt="GitHub activity metrics" />
-</p>
