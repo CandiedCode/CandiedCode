@@ -7,6 +7,7 @@
 #   event:     conference / meetup name (required)
 #   event_url: link to the event page (optional)
 #   location:  e.g. "Austin, TX" or "Virtual" (optional)
+#   abstract:  URL or repo-relative path to the talk summary (optional)
 #   slides:    URL, or a repo-relative path such as talks/2026-kubecon.pdf (optional)
 #   video:     recording URL (optional)
 #   code:      demo repo URL (optional)
@@ -20,4 +21,16 @@
 #   slides: talks/2026-11-kubecon.pdf
 #   video: https://youtu.be/...
 
-[]
+- date: 2026-11-05
+  title: Your AI Needs a Performance Review
+  event: 0111 CTO Conference (7CTOs)
+  event_url: https://luma.com/0111conf2026
+  location: San Diego, CA
+  slides: talks/2026-11-your-ai-needs-a-performance-review.pdf
+
+- date: 2025-06-18
+  title: "Run the Model, Not the Risk: Powering Private Inference for Enterprise AI Anywhere"
+  event: Weights & Biases Fully Connected 2025
+  event_url: https://wandb.ai/site/resources/events/fully-connected/san-francisco
+  location: San Francisco, CA
+  abstract: talks/2025-06-run-the-model-not-the-risk.md

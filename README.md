@@ -31,7 +31,12 @@
 - 🤖 **Hardware and robotics**, starting with a [Reachy Mini assistant](https://github.com/CandiedCode/reachy-assistant)
 
 <!--START_SECTION:talks-->
-<!-- No talks yet: add entries to talks.yml -->
+## 🎤 Talks
+
+| Date | Talk | Event | Resources |
+| ---- | ---- | ----- | --------- |
+| Nov 2026 | **Your AI Needs a Performance Review** | [0111 CTO Conference (7CTOs)](https://luma.com/0111conf2026) · San Diego, CA | [📑 Slides](talks/2026-11-your-ai-needs-a-performance-review.pdf) |
+| Jun 2025 | **Run the Model, Not the Risk: Powering Private Inference for Enterprise AI Anywhere** | [Weights & Biases Fully Connected 2025](https://wandb.ai/site/resources/events/fully-connected/san-francisco) · San Francisco, CA | [📝 Abstract](talks/2025-06-run-the-model-not-the-risk.md) |
 <!--END_SECTION:talks-->
 
 <!--START_SECTION:oss-->
