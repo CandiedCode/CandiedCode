@@ -1,8 +1,9 @@
 <h1 align="center">Hi there, I'm Jennifer <img src="https://user-images.githubusercontent.com/64318469/176737130-33ef105d-385a-43e4-a68e-33ac3f19ab12.gif" height="32" alt="waving hand" /></h1>
 
 <p align="center">
-  <b>Engineering leader building secure, privacy-preserving ML platforms.</b><br>
-  Currently leading engineering at <a href="https://github.com/protopia-ai">Protopia AI</a>.
+  <b>Engineering leader for AI agents, security and global teams.</b><br>
+  I treat technical excellence as a systems problem: architecture, incentives and people, designed together.<br>
+  VP of Engineering at <a href="https://github.com/protopia-ai">Protopia AI</a>.
 </p>
 
 <p align="center">
@@ -15,13 +16,27 @@
 
 ## 👩‍💻 About me
 
-- 🧭 **Lead** engineering teams that ship ML models and infrastructure from research to production
-- 🛡️ **Build** in the overlap of cloud native platforms, ML inference/training, and AI security
-- 🌍 **Contribute upstream** to the tools I depend on: PyTorch, Hugging Face, Kubernetes, Hypothesis, and more
+- 🧭 **Lead** a remote, international engineering team that takes ML models and infrastructure from research to production
+- 🛡️ **Focus** on where cloud native platforms, ML inference and training, and AI security meet
+- 🌍 **Contribute upstream** to the tools I depend on, including Hugging Face, Kubernetes and Hypothesis
 - 🤝 **Open to** speaking, open source collaboration, and mentoring engineers moving into leadership
 
+## 🔬 Featured work
+
+**[Does the sandbox hold?](https://github.com/CandiedCode/agent_sandboxes)** A study of how well an AI agent sandbox controls network access, tested against a real agent as well as scripted attacks. The core controls held. The weaknesses were in what an allowlist lets through, and the study documents 19 gaps with the test behind each one.
+
+## 📚 Learning in public
+
+- 🔐 **Cryptography**, to go deeper on the foundations of security
+- 🤖 **Hardware and robotics**, starting with a [Reachy Mini assistant](https://github.com/CandiedCode/reachy-assistant)
+
 <!--START_SECTION:talks-->
-<!-- No talks yet: add entries to talks.yml -->
+## 🎤 Talks
+
+| Date | Talk | Event | Resources |
+| ---- | ---- | ----- | --------- |
+| Nov 2026 | **Your AI Needs a Performance Review** | [0111 CTO Conference (7CTOs)](https://luma.com/0111conf2026) · San Diego, CA | [📑 Slides](talks/2026-11-your-ai-needs-a-performance-review.pdf) |
+| Jun 2025 | **Run the Model, Not the Risk: Powering Private Inference for Enterprise AI Anywhere** | [Weights & Biases Fully Connected 2025](https://wandb.ai/site/resources/events/fully-connected/san-francisco) · San Francisco, CA | [📝 Abstract](talks/2025-06-run-the-model-not-the-risk.md) |
 <!--END_SECTION:talks-->
 
 <!--START_SECTION:oss-->

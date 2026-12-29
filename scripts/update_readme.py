@@ -71,6 +71,7 @@ def render_talks(path: Path = TALKS) -> str:
         resources = " · ".join(
             x
             for x in (
+                _link("📝 Abstract", t.get("abstract")),
                 _link("📑 Slides", t.get("slides")),
                 _link("🎥 Video", t.get("video")),
                 _link("💻 Code", t.get("code")),
