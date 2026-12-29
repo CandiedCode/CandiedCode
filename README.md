@@ -3,7 +3,7 @@
 <p align="center">
   <b>Engineering leader for AI agents, security and global teams.</b><br>
   I treat technical excellence as a systems problem: architecture, incentives and people, designed together.<br>
-  Currently leading engineering at <a href="https://github.com/protopia-ai">Protopia AI</a>.
+  VP of Engineering at <a href="https://github.com/protopia-ai">Protopia AI</a>.
 </p>
 
 <p align="center">
